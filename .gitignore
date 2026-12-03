@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and cache (re-downloadable, too big for GitHub)
+data/
+cache/
+.fastf1-cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
